@@ -14,7 +14,7 @@ import java.nio.file.Paths;
 // 演示例子，执行 main 方法控制台输入模块表名回车自动生成对应项目目录中
 public class CodeGenerator {
     public static void main(String[] args) {
-        FastAutoGenerator.create("jdbc:mysql://111.229.170.185:3306/myblog?useUnicode=true&useSSL=false&characterEncoding=utf8&serverTimezone=Asia/Shanghai", "myblog", "liujitong0A")
+        FastAutoGenerator.create("jdbc:mysql://<host>:3306/myblog?useUnicode=true&useSSL=false&characterEncoding=utf8&serverTimezone=Asia/Shanghai", "myblog", "<你的密码>")
                 .globalConfig(builder -> {
                     builder.author("刘纪彤") // 设置作者
                             .outputDir("src/main/java"); // 输出目录
