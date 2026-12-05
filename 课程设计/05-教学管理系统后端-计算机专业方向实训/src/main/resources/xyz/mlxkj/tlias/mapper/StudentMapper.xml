@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="xyz.mlxkj.tlias.mapper.StudentMapper">
+    <update id="update">
+        UPDATE student
+        <set>
+            <if test="name != null and name != ''">
+                name = #{name},
+            </if>
+            <if test="no != null and no != ''">
+                no = #{no},
+            </if>
+            <if test="gender != null">
+                gender = #{gender},
+            </if>
+            <if test="phone != null and phone != ''">
+                phone = #{phone},
+            </if>
+            <if test="idCard != null and idCard != ''">
+                id_card = #{idCard},
+            </if>
+            <if test="isCollege != null">
+                is_college = #{isCollege},
+            </if>
+            <if test="clazzId != null and clazzId != ''">
+                clazz_id = #{clazzId},
+            </if>
+            <if test="degree != null and degree != ''">
+                degree = #{degree},
+            </if>
+            <if test="address != null and address != ''">
+                address = #{address},
+            </if>
+            <if test="graduationDate != null">
+                graduation_date = #{graduationDate},
+            </if>
+            <if test="violationCount != null">
+                violation_count = #{violationCount},
+            </if>
+            <if test="violationScore != null">
+                violation_score = #{violationScore},
+            </if>
+--             updatetime更新
+        update_time=#{updateTime},
+        </set>
+        WHERE id = #{id}
+    </update>
+    <select id="list" resultType="xyz.mlxkj.tlias.pojo.Student">
+        SELECT student.*, clazz.name clazzName FROM student
+--         左连接一个班级名称
+        LEFT JOIN clazz ON clazz.id = student.clazz_id
+        <where>
+            <if test="name != null and name != ''">
+                AND student.name LIKE CONCAT('%', #{name}, '%')
+            </if>
+            <if test="clazzId != null and clazzId != ''">
+                AND clazz_id = #{clazzId}
+            </if>
+            <if test="degree != null and degree != ''">
+                AND degree = #{degree}
+            </if>
+        </where>
+    </select>
+    <select id="countStudentDegreeData" resultType="java.util.Map">
+        select
+            (case degree when 1 then '初中'
+                         when 2 then '高中'
+                         when 3 then '大专'
+                         when 4 then '本科'
+                         when 5 then '硕士'
+                         when 6 then '博士'
+                         else '其他' end) as name,
+            count(*) value
+        from student
+        group by degree
+        order by value desc
+    </select>
+    <select id="countStudentClassData" resultType="java.util.Map">
+        select
+            clazz.name as name,
+            count(*) value
+        from student
+        left join clazz on clazz.id = student.clazz_id
+        group by clazz.id
+        order by value desc
+    </select>
+</mapper>
