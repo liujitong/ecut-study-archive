@@ -15,7 +15,7 @@
 | `CIExp4/` | 多边形裁剪。Sutherland–Hodgman 逐边裁剪，两个按钮切换裁剪窗口 | `SutherlandHodgmanClip`、`ClipAgainstEdge` | 15 |
 | `CIExp5/` | 曲线与曲面。Bezier 曲线、B 样条曲线、参数曲面、Bezier 曲面，五个按钮切换 | `BezierN`、`BSpline2`、`DrawParametricCurve`、`DrawBezierSurface` | 15 |
 | `CIExp6/` | 空 MFC 对话框工程，未实现绘图逻辑 | — | 15 |
-| `实验报告/` | 实验一至实验四的报告（`.docx`） | — | 4 |
+| `实验报告/` | 实验一至实验四的报告（`.md`，由 `.docx` 转换，截图在 `media/`） | — | 4 |
 
 合计 79 个文件，其中代码 50 个，约 3,990 行。
 

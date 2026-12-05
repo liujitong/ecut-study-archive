@@ -14,7 +14,7 @@
 | `实验2-归结推理/` | Java 实现的一阶谓词归结。`cn.xcx.fopf` 为一阶公式的类层次（原子、合取、析取、蕴含、等价、量词、项、函数），带递归下降解析器与 5 类解析异常；`cn.xcx.reasoning` 为子句化（`Clause`、`Literal`）、替换（`Replacement`）与归结（`Reasoner`）；`problems/` 下两个测试用例 | 28 |
 | `实验3-手写数字识别/` | Keras 实现 MNIST 分类：`Conv2D` + `MaxPooling` + 全连接，`batch=128`、`epochs=15`；`mnist-tuner.py` 用 KerasTuner 搜索卷积核数量与学习率 | 3 |
 | `实验4-文本情感分类/` | BERT 句向量（768 维）+ LSTM 二分类。`textToTFRecode.py` 把 `sentiment.txt` 转成 TFRecord，`textClassification.py` 训练与评估（`input_length=128`、`lstm=64`、`dropout=0.3`、`lr=1e-4`、`epochs=100`），`11.py` 为同结构的另一版脚本 | 4 |
-| `论文阅读报告/` | `AlphaZero.md` 为 AlphaZero 论文的阅读笔记（文字稿），`AlphaZero.docx`、`生成.docx` 为同一批作业的 Word 版 | 3 |
+| `论文阅读报告/` | `AlphaZero.md`、`生成模型阅读报告.md` 为两篇论文的阅读笔记；`AlphaZero.docx` 保留 Word 版 | 3 |
 
 合计 50 个文件，其中代码 41 个，约 3,840 行。
 
@@ -27,7 +27,7 @@
 | 课程课件 `一 概述.pptx`—`七 深度学习.pptx` 等 8 个 | 11 MB | 课件 |
 | 论文原文 6 篇（*Attention Is All You Need*、BERT、ERNIE 系列、AlphaGo/AlphaZero） | 8 MB | 第三方文献 |
 | `EXP/renggongzhineng3.zip` | 16 MB | 实验三的原始提交包，内容与 `实验3-手写数字识别/` 重复 |
-| `刘纪彤-2022212080.zip` | 2.4 MB | 四份报告的打包，与各目录下的 `.docx` 重复 |
+| 四份报告的打包压缩包 | 2.4 MB | 与各目录下的报告重复 |
 | `实验4/sentiment.txt`（3.6 MB）与 `sentiment_label.txt` | 3.6 MB | 语料，`textToTFRecode.py` 的输入 |
 | `实验4/sentiment_model.h5` | 5.7 MB | 训练产出的模型文件 |
 | `lib/fastjson-1.2.9.jar` | 384 KB | 第三方 jar |

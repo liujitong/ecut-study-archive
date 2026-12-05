@@ -9,7 +9,7 @@
 | 规模 | 41 个 Java 文件，3,431 行（含 Mapper XML） |
 | 构建 | Maven（`pom.xml`） |
 
-实训为小组作业，仓库内只保留本人实现的部分（`2022212080-刘纪彤`）。同组其余成员的源码与报告未入库。
+实训为小组作业，仓库内只保留本人实现的部分。同组其余成员的源码与报告未入库。
 
 ---
 
@@ -31,7 +31,7 @@
 │   ├── main/resources/     application.yml、5 个 Mapper XML
 │   └── test/java/          TliasApplicationTests
 ├── xyz/                    实训期间遗留的旧目录（dao/entity/mapper 结构），与 src 下的实现重复
-└── 实训报告.docx
+└── 实训报告.md
 ```
 
 ---

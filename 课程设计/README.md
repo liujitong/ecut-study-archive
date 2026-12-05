@@ -24,11 +24,11 @@
 
 | 编号 | 数据组织 | 关键实现 | 报告 |
 |:-:|:--|:--|:--|
-| 01 | 带头结点的单链表（`name`、`brand`、`num`、`price`） | 按单价升序的有序插入；链表与纯文本文件互转；7 个 Qt 窗口 | `../源代码存储/数据结构/数据结构课程设计/报告/` 下的 `.docx` |
+| 01 | 带头结点的单链表（`name`、`brand`、`num`、`price`） | 按单价升序的有序插入；链表与纯文本文件互转；7 个 Qt 窗口 | `../源代码存储/数据结构/数据结构课程设计/报告/` 下的 `.md` |
 | 02 | SQL Server，4 张表（`employee`、`department`、`account`、`attendance_sheet`） | CHECK 约束、7 个触发器、三级权限（`account.type` 0/1/2）、按部门隔离数据 | 无独立报告文件，DDL 与说明见 `SQL语句/1.sql` |
-| 03 | MySQL，2 张表（`users`、`blogs`） | Spring Boot REST 接口 + MyBatis-Plus；Vue 2 + Element UI + mavon-editor；路由守卫 | `Web程序设计期末作业报告.docx` / `.md` |
+| 03 | MySQL，2 张表（`users`、`blogs`） | Spring Boot REST 接口 + MyBatis-Plus；Vue 2 + Element UI + mavon-editor；路由守卫 | `Web程序设计期末作业报告.md` |
 | 04 | 带虚拟头结点的单链表模拟 20 槽环形缓冲区 | 信号量（`sem_t`）与条件变量（`pthread_cond_t`）两种同步方案；10 生产者 + 10 消费者线程 | `课程设计报告.doc` |
-| 05 | MySQL，5 张表（`dept`、`emp`、`emp_expr`、`clazz`、`student`） | Spring Boot 3 + MyBatis 的 controller/service/mapper 三层；JWT 鉴权过滤器；PageHelper 分页；阿里云 OSS 上传 | `实训报告.docx` |
+| 05 | MySQL，5 张表（`dept`、`emp`、`emp_expr`、`clazz`、`student`） | Spring Boot 3 + MyBatis 的 controller/service/mapper 三层；JWT 鉴权过滤器；PageHelper 分页；阿里云 OSS 上传 | `实训报告.md` |
 
 ---
 
