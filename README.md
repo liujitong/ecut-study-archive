@@ -22,8 +22,8 @@
 
 | 平台 | 地址 | 分支 | 体积 | 说明 |
 |:--|:--|:--|--:|:--|
-| GitHub | `liujitong/ecut-study-archive` | `main` | 175 MB | 含 `数据库/EAS_qt.mdf`、`EAS_qt_log.ldf` |
-| Gitee | `liujitong/ecut-study-archive` | `master` | 31 MB | 不含上述两个文件（单文件上限 50 MB） |
+| GitHub | `liujitong/ecut-study-archive` | `main` | 172 MB | 含 `数据库/EAS_qt.mdf`、`EAS_qt_log.ldf` |
+| Gitee | `liujitong/ecut-study-archive` | `master` | 28 MB | 不含上述两个文件（单文件上限 50 MB） |
 
 本仓库不含历史提交。2022-11-28 至 2026-12-06 的 273 次提交，其哈希、日期、提交信息与每次改动的文件清单，记录在 [`docs/05-仓库纪事.md`](docs/05-仓库纪事.md) 与 [`docs/history/`](docs/history/)。原仓库 `liujitong/Study-Program` 已于 2026-12-06 删除。
 
