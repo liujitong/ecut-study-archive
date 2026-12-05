@@ -19,6 +19,8 @@
 
 本仓库不含历史提交。2022-11-28 至 2026-12-06 的 273 次提交，其哈希、日期、提交信息与每次改动的文件清单，记录在 [`docs/05-仓库纪事.md`](docs/05-仓库纪事.md) 与 [`docs/history/`](docs/history/)。原仓库 `liujitong/Study-Program` 已于 2026-12-06 删除。
 
+三个课程设计的完整历史（含文件内容）另存为三份 `git bundle`，见 [Release `history-bundles`](https://github.com/liujitong/ecut-study-archive/releases/tag/history-bundles)，可 `git clone` 还原；还原方式见 [`docs/04-合并与迁移.md`](docs/04-合并与迁移.md#8-旧仓库删除状态)。
+
 ---
 
 ## 目录
