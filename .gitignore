@@ -1,0 +1,53 @@
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.iml
+/out/
+
+# ===== C / C++ / Qt 构建产物 =====
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+build/
+build-*/
+debug/
+release/
+*.pro.user
+*.pro.user.*
+.qmake.stash
+Makefile
+Makefile.*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+
+# ===== Java / Maven =====
+target/
+*.class
+
+# ===== Node / 前端 =====
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log
+.cache/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 补充：二进制产物 =====
+*.dll
+*.idb
+out/
